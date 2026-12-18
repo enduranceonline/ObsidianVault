@@ -1,0 +1,1580 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendario alumnos Ciberseguridad VIU//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ciberseguridad VIU · 1.º curso 2026/27
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:STANDARD
+DTSTART:19701025T030000
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:07f7d9bd2c9a1fd2693cc2cbe2b0ea93@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261014T180000
+DTEND;TZID=Europe/Madrid:20261014T200000
+SUMMARY:Estadística e investigación operativa
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:58b2ed8f94560040b464b4338ccb7b03@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261014T200000
+DTEND;TZID=Europe/Madrid:20261014T220000
+SUMMARY:Cálculo
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:d390fa40adb24adc7c83182ee23f9001@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261015T180000
+DTEND;TZID=Europe/Madrid:20261015T200000
+SUMMARY:Álgebra
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:21898981c9a7793431a51bafd9ad3e72@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261016T180000
+DTEND;TZID=Europe/Madrid:20261016T200000
+SUMMARY:Fundamentos de Programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:289b3d681dd24a382ce4b2c259a692ad@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261019T180000
+DTEND;TZID=Europe/Madrid:20261019T200000
+SUMMARY:Fundamentos de Programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:ddd35a7172e4846cc8ac4bc4674b5435@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261020T180000
+DTEND;TZID=Europe/Madrid:20261020T200000
+SUMMARY:Lógica y matemática discreta
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:7259fe4e77e1adb5d108c6e0f3bd52f0@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261021T180000
+DTEND;TZID=Europe/Madrid:20261021T200000
+SUMMARY:Estadística e investigación operativa
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:c4eac4e312fbeb7f8751b4fec2d1ac3f@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261022T180000
+DTEND;TZID=Europe/Madrid:20261022T200000
+SUMMARY:Álgebra
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:b193d79e969821f697a5b37bbd365cbd@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261022T200000
+DTEND;TZID=Europe/Madrid:20261022T220000
+SUMMARY:Cálculo
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:edff5263c69fe329134280326663c4c4@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261028T200000
+DTEND;TZID=Europe/Madrid:20261028T220000
+SUMMARY:Estadística e investigación operativa
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:edc697c014e639b8b5497d76b441fbc0@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261028T180000
+DTEND;TZID=Europe/Madrid:20261028T200000
+SUMMARY:Cálculo
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:248e2f87edfa2a1b437db1a25ed85d71@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261029T180000
+DTEND;TZID=Europe/Madrid:20261029T200000
+SUMMARY:Álgebra
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:ea1097e317e604883ff9a223727fb354@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261030T200000
+DTEND;TZID=Europe/Madrid:20261030T220000
+SUMMARY:Cálculo
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:3643057c88aa985d6cc0ae961bb284ce@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261030T180000
+DTEND;TZID=Europe/Madrid:20261030T200000
+SUMMARY:Fundamentos de Programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:58db38ab323bf2c18efa0410607411ad@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261102T200000
+DTEND;TZID=Europe/Madrid:20261102T220000
+SUMMARY:Estadística e investigación operativa
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:781c899eba3a68ce43ba1db17a04db60@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261103T180000
+DTEND;TZID=Europe/Madrid:20261103T200000
+SUMMARY:Lógica y matemática discreta
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:4ea35cfd9eef61078a369e0889a273df@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261104T180000
+DTEND;TZID=Europe/Madrid:20261104T200000
+SUMMARY:Estadística e investigación operativa
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:e1c15011e97ce003c0a04297107aa1e2@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261105T180000
+DTEND;TZID=Europe/Madrid:20261105T200000
+SUMMARY:Álgebra
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:c875624f0c02c331a12158765441999d@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261106T200000
+DTEND;TZID=Europe/Madrid:20261106T220000
+SUMMARY:Cálculo
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:213814c2f6a709755f61a991ea81b397@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261106T180000
+DTEND;TZID=Europe/Madrid:20261106T200000
+SUMMARY:Fundamentos de Programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:8349c8d731e1b75f7dc2c7f7e2bbd541@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261110T180000
+DTEND;TZID=Europe/Madrid:20261110T200000
+SUMMARY:Lógica y matemática discreta
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:34207526c4b928e661885ff8e30384e6@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261111T180000
+DTEND;TZID=Europe/Madrid:20261111T200000
+SUMMARY:Cálculo
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:57503bf086ee138a9b0642446a2da998@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261111T200000
+DTEND;TZID=Europe/Madrid:20261111T220000
+SUMMARY:Estadística e investigación operativa
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:1c8144d752135ffcbc88c4e9efe8fe35@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261112T200000
+DTEND;TZID=Europe/Madrid:20261112T220000
+SUMMARY:Lógica y matemática discreta (hora por confirmar)
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. La hora de este día n
+ o está clara en el PDF.
+END:VEVENT
+BEGIN:VEVENT
+UID:31446da2d8f9f83f113d24ffb17cc839@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261112T180000
+DTEND;TZID=Europe/Madrid:20261112T200000
+SUMMARY:Álgebra
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ce51c3e8d3e23758634375793be8993@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261113T180000
+DTEND;TZID=Europe/Madrid:20261113T200000
+SUMMARY:Fundamentos de Programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:85427de05036f45a609a583e27bcbcc3@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261117T180000
+DTEND;TZID=Europe/Madrid:20261117T200000
+SUMMARY:Álgebra
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:e997b130474b5777f1cab6aa76911082@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261118T180000
+DTEND;TZID=Europe/Madrid:20261118T200000
+SUMMARY:Estadística e investigación operativa
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:1d9b3abbe79affd944b88dc703f0353d@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261119T180000
+DTEND;TZID=Europe/Madrid:20261119T200000
+SUMMARY:Álgebra
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:9cfcc2280f4258209cc296b2cd72719f@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261120T200000
+DTEND;TZID=Europe/Madrid:20261120T220000
+SUMMARY:Cálculo
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:68868619adc92c5419ec65f6585d4480@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261120T180000
+DTEND;TZID=Europe/Madrid:20261120T200000
+SUMMARY:Fundamentos de Programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:97f3e63ff67e43ca388c34369f6eb761@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261123T200000
+DTEND;TZID=Europe/Madrid:20261123T220000
+SUMMARY:Estadística e investigación operativa
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:4a927d7fa8b064123ec61729789abda7@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261124T180000
+DTEND;TZID=Europe/Madrid:20261124T200000
+SUMMARY:Lógica y matemática discreta
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:11ba26502630ad1e44ddf3f7d5b1e837@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261125T200000
+DTEND;TZID=Europe/Madrid:20261125T220000
+SUMMARY:Lógica y matemática discreta
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:ac767a344ddf2b09cc712a06e63b7180@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261125T180000
+DTEND;TZID=Europe/Madrid:20261125T200000
+SUMMARY:Estadística e investigación operativa
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:def08127640d4892d5f48eddd4f0fe60@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261126T200000
+DTEND;TZID=Europe/Madrid:20261126T220000
+SUMMARY:Lógica y matemática discreta (hora por confirmar)
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. La hora de este día n
+ o está clara en el PDF.
+END:VEVENT
+BEGIN:VEVENT
+UID:307cb3b90a57be2a2ac74238614c4ad2@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261126T180000
+DTEND;TZID=Europe/Madrid:20261126T200000
+SUMMARY:Álgebra
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:19faa2491fca30590c6379010d279579@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261127T200000
+DTEND;TZID=Europe/Madrid:20261127T220000
+SUMMARY:Cálculo
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:1d9d57ba08e471681baecee64b521c7d@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261127T180000
+DTEND;TZID=Europe/Madrid:20261127T200000
+SUMMARY:Fundamentos de Programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:24640caa16716eb2a514475f1d0c3f30@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261201T180000
+DTEND;TZID=Europe/Madrid:20261201T200000
+SUMMARY:Lógica y matemática discreta
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:161ef3c02a7b4d17fedae6d139ebeec8@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261202T180000
+DTEND;TZID=Europe/Madrid:20261202T200000
+SUMMARY:Estadística e investigación operativa
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:b27b807ec0f998c6467bee36096e517f@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261203T180000
+DTEND;TZID=Europe/Madrid:20261203T200000
+SUMMARY:Álgebra
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:c3f11228f956115867d3302c91bdcc06@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261204T180000
+DTEND;TZID=Europe/Madrid:20261204T200000
+SUMMARY:Lógica y matemática discreta
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:47a1f3130c5521b426b372d8d971c9c5@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261207T180000
+DTEND;TZID=Europe/Madrid:20261207T200000
+SUMMARY:Cálculo
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:61c01b9c4c23306e7fe3b72b2f61f9f9@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261209T180000
+DTEND;TZID=Europe/Madrid:20261209T200000
+SUMMARY:Cálculo
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:229cbb20f7c9ed125059648b51ee751a@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261209T200000
+DTEND;TZID=Europe/Madrid:20261209T220000
+SUMMARY:Estadística e investigación operativa
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:69962a844b7ebd18ab8d839a4f11450c@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261210T180000
+DTEND;TZID=Europe/Madrid:20261210T200000
+SUMMARY:Álgebra
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:1aa12eb7e0c29c51300a2017862abe09@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261211T200000
+DTEND;TZID=Europe/Madrid:20261211T220000
+SUMMARY:Lógica y matemática discreta
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:15482e9a815308a0bdc58cdf2dd2476a@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261211T180000
+DTEND;TZID=Europe/Madrid:20261211T200000
+SUMMARY:Fundamentos de Programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:68a86f666d75b2e1b1c565ff0dadd71b@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261214T180000
+DTEND;TZID=Europe/Madrid:20261214T200000
+SUMMARY:Cálculo
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:c21f3b3674ff76b3d97f3ffc6ef97c5f@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261214T200000
+DTEND;TZID=Europe/Madrid:20261214T220000
+SUMMARY:Fundamentos de Programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:02d379ac7f647a5255663d8576f15765@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261215T200000
+DTEND;TZID=Europe/Madrid:20261215T220000
+SUMMARY:Lógica y matemática discreta
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:8cd059837307d154d4e4b23cc486d62b@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261216T180000
+DTEND;TZID=Europe/Madrid:20261216T200000
+SUMMARY:Estadística e investigación operativa
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:998af0fb3b89b7ce9cd1f6c8b601e0ab@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261217T200000
+DTEND;TZID=Europe/Madrid:20261217T220000
+SUMMARY:Lógica y matemática discreta (hora por confirmar)
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. La hora de este día n
+ o está clara en el PDF.
+END:VEVENT
+BEGIN:VEVENT
+UID:c4c09748a5c37b9a0ad32aad650f7587@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261217T180000
+DTEND;TZID=Europe/Madrid:20261217T200000
+SUMMARY:Álgebra
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:3876bb07d3e78262b187538a91774e84@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20261218T180000
+DTEND;TZID=Europe/Madrid:20261218T200000
+SUMMARY:Fundamentos de Programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:b8003dfe62b4af3e44f6e79a7e8a9018@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270107T200000
+DTEND;TZID=Europe/Madrid:20270107T220000
+SUMMARY:Fundamentos de Programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:29c5314c42e732f6aa640e280d608d7c@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270107T180000
+DTEND;TZID=Europe/Madrid:20270107T200000
+SUMMARY:Álgebra
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:b5a17745525f976d5204bb9a647fed78@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270108T200000
+DTEND;TZID=Europe/Madrid:20270108T220000
+SUMMARY:Cálculo
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:ab072e2e2ce2dc0fc9b67473473efc02@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270111T180000
+DTEND;TZID=Europe/Madrid:20270111T200000
+SUMMARY:Cálculo
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:cd22c0cc08b462f4320d1f6c5866dfa2@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270111T200000
+DTEND;TZID=Europe/Madrid:20270111T220000
+SUMMARY:Fundamentos de Programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:dff7972bfcf285379054ff137681da15@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270112T180000
+DTEND;TZID=Europe/Madrid:20270112T200000
+SUMMARY:Lógica y matemática discreta
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:f287c81887570f4b594257c2c8d52c52@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270113T180000
+DTEND;TZID=Europe/Madrid:20270113T200000
+SUMMARY:Estadística e investigación operativa
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:ddb4d060f87b372769e78b8c41cbd73c@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270114T180000
+DTEND;TZID=Europe/Madrid:20270114T200000
+SUMMARY:Álgebra
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:910a8b8708e09bbafd2c75c404508f1a@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270115T180000
+DTEND;TZID=Europe/Madrid:20270115T200000
+SUMMARY:Fundamentos de Programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:43baf2eb04e0fa93a69cd235bf770b5c@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270208T180000
+DTEND;TZID=Europe/Madrid:20270208T200000
+SUMMARY:Algoritmos y estructura de datos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:a2ca69857878869ff9fb4d1ec8c2ad04@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270209T180000
+DTEND;TZID=Europe/Madrid:20270209T200000
+SUMMARY:Metodología de la programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:e13207241465f82f5f9cc7a9cc0ec3fd@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270210T200000
+DTEND;TZID=Europe/Madrid:20270210T220000
+SUMMARY:Redes
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:4befb5c31294475d694c75ac7f3666fd@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270211T180000
+DTEND;TZID=Europe/Madrid:20270211T200000
+SUMMARY:Sistemas operativos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:679d12b1acc3f959eb392fa79ecc984d@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270212T180000
+DTEND;TZID=Europe/Madrid:20270212T200000
+SUMMARY:Fundamentos de computadores
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:c790825d6d7b214188e53219df15022b@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270215T180000
+DTEND;TZID=Europe/Madrid:20270215T200000
+SUMMARY:Algoritmos y estructura de datos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:30fb712ab6566183e9e82f5486626e17@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270216T180000
+DTEND;TZID=Europe/Madrid:20270216T200000
+SUMMARY:Metodología de la programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:bf4c4819c04acff6b466b5737028d57a@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270217T180000
+DTEND;TZID=Europe/Madrid:20270217T200000
+SUMMARY:Redes
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:7a1cd234a16ba64354ea57a5ad06a3f7@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270217T200000
+DTEND;TZID=Europe/Madrid:20270217T220000
+SUMMARY:Algoritmos y estructura de datos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:315ee8ad7d2e51da6ae9b20231777122@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270218T180000
+DTEND;TZID=Europe/Madrid:20270218T200000
+SUMMARY:Sistemas operativos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:2d72b48b6c0fc7057b314db309d41880@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270219T180000
+DTEND;TZID=Europe/Madrid:20270219T200000
+SUMMARY:Fundamentos de computadores
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:3a05a044e47d7ebdf7e3b50704dd0acb@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270222T180000
+DTEND;TZID=Europe/Madrid:20270222T200000
+SUMMARY:Algoritmos y estructura de datos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:64ca5a82344f56f9a8ba854901be6eae@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270223T180000
+DTEND;TZID=Europe/Madrid:20270223T200000
+SUMMARY:Metodología de la programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:13dc33798b76852578a3385e6d89b0f4@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270224T200000
+DTEND;TZID=Europe/Madrid:20270224T220000
+SUMMARY:Redes
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:31804539a547bb26f3cba08465e91bc4@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270225T180000
+DTEND;TZID=Europe/Madrid:20270225T200000
+SUMMARY:Sistemas operativos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:050ebe198c69783d024f771da3069c48@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270226T180000
+DTEND;TZID=Europe/Madrid:20270226T200000
+SUMMARY:Fundamentos de computadores
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:8d350ba28482c5ffba086565c6c9b5ac@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270301T180000
+DTEND;TZID=Europe/Madrid:20270301T200000
+SUMMARY:Algoritmos y estructura de datos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:e89428c7ba1d0406b359f254e194a400@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270302T180000
+DTEND;TZID=Europe/Madrid:20270302T200000
+SUMMARY:Metodología de la programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:2a824b048348814a4deb29da0f4f20e1@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270303T200000
+DTEND;TZID=Europe/Madrid:20270303T220000
+SUMMARY:Redes
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:96a4b0d828578eab9fc464560b8969c4@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270304T200000
+DTEND;TZID=Europe/Madrid:20270304T220000
+SUMMARY:Metodología de la programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:8f4c7ad62dcac25c84aa079d69ce6ddb@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270304T180000
+DTEND;TZID=Europe/Madrid:20270304T200000
+SUMMARY:Sistemas operativos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:6c42a92d1f784aba4965d709b29db3a3@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270305T180000
+DTEND;TZID=Europe/Madrid:20270305T200000
+SUMMARY:Fundamentos de computadores
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:de9bdd2e31828490861f16efca54ad4b@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270308T200000
+DTEND;TZID=Europe/Madrid:20270308T220000
+SUMMARY:Redes
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:aecdc6956f6ce5fe741f265bd79321d8@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270308T180000
+DTEND;TZID=Europe/Madrid:20270308T200000
+SUMMARY:Algoritmos y estructura de datos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:3fb735e7d1ef64741256c38646e56c70@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270309T180000
+DTEND;TZID=Europe/Madrid:20270309T200000
+SUMMARY:Metodología de la programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:c85b56f87f6e19ef03eeb7161ff9ca1a@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270310T200000
+DTEND;TZID=Europe/Madrid:20270310T220000
+SUMMARY:Redes
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:66417935972e0388219f6c73f1b2ce55@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270311T180000
+DTEND;TZID=Europe/Madrid:20270311T200000
+SUMMARY:Sistemas operativos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:555ff61598a7527c338def1803db85c5@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270312T180000
+DTEND;TZID=Europe/Madrid:20270312T200000
+SUMMARY:Fundamentos de computadores
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:1b6370828dfe524d5d2b2cfedb614833@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270315T180000
+DTEND;TZID=Europe/Madrid:20270315T200000
+SUMMARY:Algoritmos y estructura de datos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:08588dca78068330b327571a3b9767bd@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270316T180000
+DTEND;TZID=Europe/Madrid:20270316T200000
+SUMMARY:Metodología de la programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:cb67bda3d92d4636f3c3073cdc1a7ba9@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270317T200000
+DTEND;TZID=Europe/Madrid:20270317T220000
+SUMMARY:Redes
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:367d1c71137ed8639c211ed919b8fab9@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270317T180000
+DTEND;TZID=Europe/Madrid:20270317T200000
+SUMMARY:Fundamentos de computadores
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:0556e193c6c062e2278debefdfdbb411@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270318T180000
+DTEND;TZID=Europe/Madrid:20270318T200000
+SUMMARY:Sistemas operativos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:bdaaab2f13434ba66c65be5d62fb7345@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270322T180000
+DTEND;TZID=Europe/Madrid:20270322T200000
+SUMMARY:Algoritmos y estructura de datos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:29ac050b7b12edc9b1245248b25af8e2@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270323T180000
+DTEND;TZID=Europe/Madrid:20270323T200000
+SUMMARY:Metodología de la programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:9789147bb7ce0bbb91a7c31a59675077@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270323T200000
+DTEND;TZID=Europe/Madrid:20270323T220000
+SUMMARY:Sistemas operativos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:dc1e9dca9a13e3e609d58791cb6fd5f9@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270324T200000
+DTEND;TZID=Europe/Madrid:20270324T220000
+SUMMARY:Redes
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:30aefb218f16c32ebf56a64c0d5774ca@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270325T180000
+DTEND;TZID=Europe/Madrid:20270325T200000
+SUMMARY:Sistemas operativos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:95260b9d8521c9f54cb0026f6e6f1b46@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270406T180000
+DTEND;TZID=Europe/Madrid:20270406T200000
+SUMMARY:Metodología de la programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:49ce6bce7a4f249ef5f8278e18558d24@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270407T200000
+DTEND;TZID=Europe/Madrid:20270407T220000
+SUMMARY:Redes
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:f8699725ad2e0e8cafbb07f06cec6294@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270408T180000
+DTEND;TZID=Europe/Madrid:20270408T200000
+SUMMARY:Sistemas operativos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:a5b9d8c252482f24196727b219b1a9d7@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270409T180000
+DTEND;TZID=Europe/Madrid:20270409T200000
+SUMMARY:Fundamentos de computadores
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:ef71997c4b583d2bffd4600e9ca2d3ee@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270412T180000
+DTEND;TZID=Europe/Madrid:20270412T200000
+SUMMARY:Algoritmos y estructura de datos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:cba48ce9f6114ae56ad84d4ce783874b@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270413T180000
+DTEND;TZID=Europe/Madrid:20270413T200000
+SUMMARY:Metodología de la programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:81c8fd9aac2cdc50aeda0fb5a9872f30@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270414T180000
+DTEND;TZID=Europe/Madrid:20270414T200000
+SUMMARY:Redes
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:c54ced5d4527015cf678c162190ef9c0@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270414T200000
+DTEND;TZID=Europe/Madrid:20270414T220000
+SUMMARY:Algoritmos y estructura de datos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:e01cc142c813fb1f49bec89f89b1898c@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270415T180000
+DTEND;TZID=Europe/Madrid:20270415T200000
+SUMMARY:Sistemas operativos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:1ad8ff8036988710867919a2867894ec@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270416T180000
+DTEND;TZID=Europe/Madrid:20270416T200000
+SUMMARY:Fundamentos de computadores
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:3cd361165859583d9068bfb975a797e2@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270419T180000
+DTEND;TZID=Europe/Madrid:20270419T200000
+SUMMARY:Algoritmos y estructura de datos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:79605e83acea91c3639595f709841d10@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270420T180000
+DTEND;TZID=Europe/Madrid:20270420T200000
+SUMMARY:Metodología de la programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:472506482b2d361e26643b5a6a3288f5@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270421T200000
+DTEND;TZID=Europe/Madrid:20270421T220000
+SUMMARY:Redes
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:9e4ca3ed8b02e98c5dd1d3d486d974cd@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270422T180000
+DTEND;TZID=Europe/Madrid:20270422T200000
+SUMMARY:Sistemas operativos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:14911a9d557e58b13fc9f8489d474b80@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270423T180000
+DTEND;TZID=Europe/Madrid:20270423T200000
+SUMMARY:Fundamentos de computadores
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:b2b162db53edf97fd34f866375772b98@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270426T180000
+DTEND;TZID=Europe/Madrid:20270426T200000
+SUMMARY:Algoritmos y estructura de datos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:ca49d32c7a6fe87788ec49f76e3858da@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270427T180000
+DTEND;TZID=Europe/Madrid:20270427T200000
+SUMMARY:Metodología de la programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:c143f143765adfa355ebd2db5d21f8c2@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270428T200000
+DTEND;TZID=Europe/Madrid:20270428T220000
+SUMMARY:Redes
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:50fd84738e60fb49362805b7e5aac4ef@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270428T180000
+DTEND;TZID=Europe/Madrid:20270428T200000
+SUMMARY:Fundamentos de computadores
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:9eb51f61232cfc49221ef13811895e99@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270429T180000
+DTEND;TZID=Europe/Madrid:20270429T200000
+SUMMARY:Sistemas operativos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:d88f93609ff630b3e452f68dfbfba01c@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270430T180000
+DTEND;TZID=Europe/Madrid:20270430T200000
+SUMMARY:Fundamentos de computadores
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:fa5b13ba50e1761e32ce807bfec2f9c4@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270503T180000
+DTEND;TZID=Europe/Madrid:20270503T200000
+SUMMARY:Algoritmos y estructura de datos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:359ee51bc9f2ca23c14c8958770fb758@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270504T180000
+DTEND;TZID=Europe/Madrid:20270504T200000
+SUMMARY:Metodología de la programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:c519ba20bf6602a3b177849f514fdece@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270505T200000
+DTEND;TZID=Europe/Madrid:20270505T220000
+SUMMARY:Redes
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:4ce85eacee5fc18d6fff9cd5ec28b24e@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270505T180000
+DTEND;TZID=Europe/Madrid:20270505T200000
+SUMMARY:Fundamentos de computadores
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:d1ead1382879011a50544973e0fcbb12@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270506T180000
+DTEND;TZID=Europe/Madrid:20270506T200000
+SUMMARY:Sistemas operativos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:f6821264210807f3d4bcc87b0de7388a@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=Europe/Madrid:20270507T180000
+DTEND;TZID=Europe/Madrid:20270507T200000
+SUMMARY:Fundamentos de computadores
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus.
+END:VEVENT
+BEGIN:VEVENT
+UID:56de49d5ab2e44f663a47e849c043873@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Tutoría colectiva (director/a de título)
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora no indicada en el
+  calendario.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dead0695d7421eacf1cbd270a9758bfd@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Examen 1.ª conv. · Cálculo
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1aedcafc367aa02affc3cf7f178445f0@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Examen 1.ª conv. · Lógica y matemática discreta
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12cf30cf505f63040d47d7b73689dc41@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Examen 1.ª conv. · Estadística e investigación operativa
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a45c9de9a4c95d728ecd7244fea0fc79@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Examen 1.ª conv. · Álgebra
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:21a2d3d8c00f233e788827cf7d5bdeb8@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Examen 1.ª conv. · Fundamentos de Programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:827e5ca9c03f2374e062d8ca036fcaad@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Examen 1.ª conv. · Algoritmos y estructura de datos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec73aa42eaea5e8e9b12cc647ef1fa4b@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Examen 1.ª conv. · Metodología de la programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:158987b47f72e39f81ced0e90a764018@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Examen 1.ª conv. · Redes
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2a9eb8d44ad779c0616b135779dcd19@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Examen 1.ª conv. · Sistemas operativos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:edc33e0463f36edbe8a7b0e57f895c66@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Examen 1.ª conv. · Fundamentos de computadores
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5439225533644f274f4bc46dd328a515@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Examen 2.ª conv. · Cálculo
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6cd79b6ef450a5c860dbd82f5dc58f71@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Examen 2.ª conv. · Lógica y matemática discreta
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cb3b50531b033a3d672512f2ee45e2ac@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Examen 2.ª conv. · Estadística e investigación operativa
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01c87f8e4a6fc5743ec62b2cab42abc6@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Examen 2.ª conv. · Álgebra
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f692e837aefece86472e1b1da0de9c00@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Examen 2.ª conv. · Fundamentos de Programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d57a9b95610bed305d2c6e617431375@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Examen 2.ª conv. · Algoritmos y estructura de datos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2e6a09c3f69c36e2e7485bacc72d6a7@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Examen 2.ª conv. · Metodología de la programación
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:612859041137b067557e1164aaa2febe@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Examen 2.ª conv. · Redes
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c8f4ecd60af40641675d1c961469ed1d@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Examen 2.ª conv. · Sistemas operativos
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dd7c1cb902ea0d0329d31965f068e119@ciber-viu-alumnos
+DTSTAMP:20261128T120000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Examen 2.ª conv. · Fundamentos de computadores
+DESCRIPTION:VIU · Grado en Ciberseguridad · 1.º curso (2026/27). Hora pe
+ ninsular española. Calendario no oficial hecho por alumnos a partir del P
+ DF de la VIU\; puede variar: confirma en el campus. Hora por confirmar: la
+  comunica el profesorado unos días antes.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
