@@ -1,0 +1,43 @@
+# abcdefghijklmnopqrstuvwxyz
+
+def shift(char,n):
+    unicode=ord(char)
+    unicode += n
+
+    while unicode > 122:
+        unicode -= 26
+
+    while unicode < 97:
+        unicode += 26
+
+    return chr(unicode)
+
+def encrypt(message,n):
+    result=''
+    for char in message:
+            result +=shift(char,n)
+    return result
+
+#Testing first letters of the alphabet
+print(shift('a',0))     #a
+print(shift('a',3))     #d
+print(shift('a',10))    #k
+
+#Testing last letters of the alphabet
+print(shift('w',0))     #w
+print(shift('w',3))     #z
+print(shift('w',5))     #b
+
+#Testing large shifts
+print(shift('w',26))     #w
+print(shift('w',52))     #z
+print(shift('w',100))    #s
+
+top_secret='todaywehaveclass'
+key=7
+
+encrypted=encrypt(top_secret,key)
+print(encrypted)
+
+decrypted=encrypt(encrypted, -key)
+print(decrypted)

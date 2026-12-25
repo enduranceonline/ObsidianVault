@@ -28,7 +28,7 @@ Cambiar la **representación** de los datos para que un sistema los pueda transm
 ```
 
 > [!warning] Base64 no es cifrado
-> Un error clásico es "proteger" contraseñas o tokens en Base64. Se revierte en un segundo. En los CTF, un texto que acaba en `=` o `==` suele ser Base64: es una de las primeras cosas a probar.
+> Un error clásico es "proteger" contraseñas o tokens en Base64. Se revierte en un segundo. En los CTF, un texto que acaba en = o == suele ser Base64: es una de las primeras cosas a probar.
 
 ## Cifrar
 
@@ -85,7 +85,7 @@ Usos:
 
 ## Cómo distinguirlos en un reto
 
-- ¿Solo caracteres `A-Z a-z 0-9 + /` y quizá `=` al final? → probablemente **Base64**.
+- ¿Solo caracteres `A-Z a-z 0-9 + /` y quizá = al final? → probablemente **Base64**.
 - ¿Solo `0-9 a-f` con longitud fija? 32 caracteres → MD5 · 40 → SHA-1 · 64 → SHA-256. Probablemente un **hash**: no se descifra, se busca o se adivina.
 - ¿Palabras de la misma longitud que el original, letras "movidas"? → **cifrado clásico** (César, Atbash, sustitución): análisis de frecuencias.
 - ¿Bytes aleatorios sin patrón y sin longitud fija? → probablemente **cifrado moderno**: hace falta la clave.
